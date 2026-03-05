@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Academic Portfolio</title>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:linear-gradient(120deg,#cb60b8,#9a0986);
+color:#ece5e5;
+}
+
+/* Header */
+
+header{
+text-align:center;
+padding:40px;
+color:rgb(8, 8, 8);
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+font-weight: bold;
+}
+
+/* Navigation Buttons */
+
+.nav{
+text-align:center;
+margin-bottom:30px;
+}
+
+.nav button{
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:25px;
+background:rgb(18, 17, 17);
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+color:white; 
+}
+
+.nav button:hover{
+background:#eeeaea;
+color:rgb(16, 16, 16);
+transform:scale(1.1);
+}
+
+/* Section Style */
+
+section{
+background:rgb(23, 22, 22);
+margin:30px auto;
+padding:30px;
+width:80%;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+section h2{
+text-align:center;
+color:#e4e1e1;
+}
+
+/* Skills */
+
+.skills span{
+display:inline-block;
+background:#6d6b6b;
+color:rgb(211, 209, 209);
+padding:8px 15px;
+margin:5px;
+border-radius:20px;
+}
+
+/* Project Cards */
+
+.project-card{
+background:#6d6b6b;
+padding:15px;
+margin:15px;
+border-radius:10px;
+transition:0.3s;
+color:rgb(239, 234, 234); 
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.resume-btn{
+padding:12px 30px;
+border:none;
+border-radius:25px;
+background:#6d6b6b;
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.resume-btn:hover{
+background:#eeeeec;
+transform:scale(1.1);
+}
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Kanika Verma</h1>
+<p>Academic Portfolio</p>
+</header>
+
+<div class="nav">
+<button onclick="document.getElementById('about').scrollIntoView()">About</button>
+<button onclick="document.getElementById('academics').scrollIntoView()">Academics</button>
+<button onclick="document.getElementById('projects').scrollIntoView()">Projects</button>
+<button onclick="document.getElementById('skills').scrollIntoView()">Skills</button>
+<button onclick="document.getElementById('contact').scrollIntoView()">Contact</button>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am Kanika Verma pursuing a Bachelor's degree in Information Technology with an interest in Artificial Intelligence
+and web application development. I enjoy developing innovative solutions
+and continuously improving my technical skills.
+</p>
+</section>
+
+<section id="academics">
+<h2>Academic Details</h2>
+<ul>
+<li>
+<strong>Banasthali Vidyapith</strong><br>
+Bachelor's Degree in Information Technology (2023-Present)<br>
+Current CGPA: 7.8
+</li>
+<br>
+<li>
+<strong>City Vocational Public School</strong><br>
+Senior Secondary Certificate (2021–2022)
+</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-card">
+<h3>Nitisaar: A Personalized Scheme Recommendation App</h3>
+<p>Developed using Flutter to recommend government schemes based on user profile.</p>
+</div>
+
+<div class="project-card">
+<h3>Report on Synthetic Data In Healthcare</h3>
+<p>Research report on the use of Artificial Intelligence in healthcare applications.</p>
+</div>
+
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+<span>Flutter</span>
+<span>Dart</span>
+<span>Python</span>
+<span>Java</span>
+<span>HTML/CSS</span>
+<span>SQL</span>
+<span>Problem Solving</span>
+</div>
+</section>
+
+<section id="resume">
+<h2>Resume</h2>
+<div style="text-align:center; margin-top:20px;">
+<a href="resume.pdf" download>
+<button class="resume-btn">Download Resume</button>
+</a>
+</div>
+<div style="text-align:center; margin-top:20px;">
+
+<a href="2317209_kanikaverma.pdf" target="_blank">
+<button class="resume-btn">Open Resume</button>
+</a>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: kanikaverma84062@email.com</p>
+<p>LinkedIn: www.linkedin.com/in/kanika-verma-469845356</p>
+</section>
+
+<footer>
+<p>© 2026 Kanika Verma</p>
+</footer>
+
+</body>
+</html>
